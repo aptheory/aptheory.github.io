@@ -30,10 +30,10 @@ render_with_liquid: true
 
 <!-- END: rotating text animation -->
 
-I am a Pharmaceutical Sciences student from 🇹🇭 Thailand, with hands-on experience in Artificial Intelligence (AI). I am driven to bridge the gap between technology and Pharma. By leveraging my PharmD background alongside AI expertise, I aim to contribute to transformative advancements across both the pharmaceutical industry and pharmacy practice.
+I am a Doctor of Pharmacy (PharmD) graduate and Master of Pharmacy in Pharmaceutical Sciences candidate from 🇹🇭 Thailand, working as a Chemoinformatics Researcher at [QSAR Labs](https://qsarlabs.com/) (Tarapong Srisongkram Lab, Khon Kaen University). I am driven to bridge the gap between Artificial Intelligence (AI) and Pharma—leveraging my pharmaceutical background alongside machine learning and deep learning expertise to contribute to advancements across drug discovery, pharmaceutical industry, and pharmacy practice.
 
 
 * <i class="fa-solid fa-fire-flame-curved fa-sm" style="color: #ff477e;"></i>&nbsp;&nbsp;I’m currently working on {{ site.author.current_project }}
-* <i class="fa-solid fa-comment-dots fa-sm"></i>&nbsp;&nbsp;Ask me about <i class="fa-solid fa-microchip fa-sm" style="color: #3b9aff;"></i>&nbsp;AI in&nbsp;<i class="fa-solid fa-capsules fa-sm" style="color: #1ca67c;"></i>&nbsp;Pharma
-* <i class="fa-solid fa-cube fa-sm"></i>&nbsp;&nbsp;Experienced in <i class="fa-brands fa-python"></i>&nbsp;Python, <i class="fa-solid fa-database fa-sm"></i>&nbsp;SQL
+* <i class="fa-solid fa-comment-dots fa-sm"></i>&nbsp;&nbsp;Ask me about <i class="fa-solid fa-microchip fa-sm" style="color: #3b9aff;"></i>&nbsp;AI in&nbsp;<i class="fa-solid fa-capsules fa-sm" style="color: #1ca67c;"></i>&nbsp;Pharma & Chemoinformatics
+* <i class="fa-solid fa-cube fa-sm"></i>&nbsp;&nbsp;Experienced in <i class="fa-brands fa-python"></i>&nbsp;Python (PyTorch, TensorFlow, Pandas), <i class="fa-solid fa-database fa-sm"></i>&nbsp;MySQL, LaTeX, and Git
 
