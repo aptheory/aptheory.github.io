@@ -1,33 +1,30 @@
 /* ==========================================================================
-   DARK THEME
+   DARK THEME — Academic Editorial Charcoal & Blue
    ========================================================================== */
 
-/* Xcode Dark Mode-inspired colors */
-$gray                       : #7d8696;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
+$gray                       : #8b95a5;
+$dark-gray                  : #272c35;
+$darker-gray                : #1c2028;
+$light-gray                 : #9ca5b4;
 
-$background                 : #282c34; /* Deep dark gray (Xcode's editor background) */
-$background-light           : mix(#fff, $background, 70%);
-$background-lighter         : mix(#fff, $background, 85%);
-$text                       : #e5e6eb; /* Soft gray-white for readability */
-$link                       : #3fb9ff; /* Apple's signature blue */
-$link-dark                  : mix(#000, $link, 30%);
-$link-light                 : mix(#fff, $link, 35%);
+$background                 : #15181e; /* Deep charcoal-slate */
+$background-light           : #222731;
+$background-lighter         : #2c3240;
+$text                       : #ebeef4; /* Crisp warm off-white */
+$link                       : #60a5fa; /* Clean editorial blue */
+$link-dark                  : #93c5fd;
+$link-light                 : #3b82f6;
 
-/* Xcode-inspired site-specific colors */
-$danger-color               : #ff375f; /* Apple Red */
-$info-color                 : #64d2ff; /* Light blue accent */
-$notice-color               : #7d8696;
-$success-color              : #34c759; /* Apple Green */
-$warning-color              : #ff9f0a; /* Bright orange */
-
-
+/* Site-specific semantic colors */
+$danger-color               : #ef6f6c;
+$info-color                 : #60a5fa;
+$notice-color               : #8b95a5;
+$success-color              : #60a5fa;
+$warning-color              : #f59e0b;
 
 /* Other basic settings for the template */
-$border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$border-radius              : 6px;
+$box-shadow                 : 0 2px 8px rgba(0, 0, 0, 0.25);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
@@ -39,18 +36,31 @@ $sidebar-screen-min-width   : 1024px;
 html[data-theme="dark"] {
     --global-base-color                 : #{$background};
     --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
+    --global-footer-bg-color            : #101318;
+    --global-border-color               : #282e38;
+    --global-dark-border-color          : #394150;
+    --global-code-background-color      : #1e232c;
+    --global-code-text-color            : #e2e6ee;
     --global-fig-caption-color          : #{$light-gray};
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-dark};
     --global-link-color-visited         : #{$link-light};
     --global-masthead-link-color        : #{$text};
-    --global-masthead-link-color-hover  : #{$background-light};
+    --global-masthead-link-color-hover  : #{$link};
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+
+    /* Editorial surface & CV tokens */
+    --cv-surface                        : #1c2028;
+    --cv-surface-subtle                 : #232833;
+    --cv-accent                         : #60a5fa;
+    --cv-accent-hover                   : #93c5fd;
+    --cv-btn-bg                         : #2563eb;
+    --cv-btn-hover                      : #3b82f6;
+    --cv-accent-soft                    : rgba(96, 165, 250, 0.14);
+    --cv-accent-border                  : rgba(96, 165, 250, 0.30);
+    --cv-muted                          : #9ca5b4;
+    --cv-border                         : #2a303c;
+    --cv-shadow                         : 0 2px 10px rgba(0, 0, 0, 0.28);
 }

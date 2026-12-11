@@ -11,10 +11,40 @@ author_profile: true
 
 {% include base_path %}
 
+<div class="pub-filters" role="group" aria-label="Filter publications by authorship">
+  <button type="button" class="pub-filter-btn" data-filter="first" aria-pressed="false">First Author</button>
+  <button type="button" class="pub-filter-btn" data-filter="co" aria-pressed="false">Co-Author</button>
+</div>
+
+<div id="publications-list">
 {% assign pubs = site.publications | sort: "date" | reverse %}
 {% for post in pubs %}
   {% include publication-title-list.html %}
 {% endfor %}
+</div>
 
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.pub-filter-btn');
+  var rows = document.querySelectorAll('#publications-list .editorial-row');
+  var activeFilter = null;
 
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      activeFilter = (activeFilter === filter) ? null : filter;
 
+      buttons.forEach(function (b) {
+        var isActive = b.getAttribute('data-filter') === activeFilter;
+        b.classList.toggle('is-active', isActive);
+        b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      rows.forEach(function (row) {
+        var role = row.getAttribute('data-author-role');
+        row.style.display = (!activeFilter || role === activeFilter) ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>

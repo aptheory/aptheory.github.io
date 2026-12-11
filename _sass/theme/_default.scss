@@ -1,26 +1,24 @@
 /* ==========================================================================
-   DEFAULT THEME
+   DEFAULT THEME — Academic Editorial Paper & Blue
    ========================================================================== */
 
 /* Color codes used for the theme */
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : #9ba1a6;
-$lighter-gray               : mix(#fff, $gray, 90%);
+$gray                       : #5b6370;
+$dark-gray                  : #1e2430;
+$darker-gray                : #141821;
+$light-gray                 : #6c7482;
+$lighter-gray               : #e2e4e9;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color: #0071eb; 
-$notice-color: #2c3e50; // Dark charcoal for a modern, strong appearance
-//$info-color                 : #2f7f93;
-//$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #060505;
+$danger-color               : #c0392b;
+$info-color                 : #1d4ed8;
+$notice-color               : #334155;
+$success-color              : #2563eb;
+$warning-color              : #b45309;
 
 /* Other basic settings for the template */
-$border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$border-radius              : 6px;
+$box-shadow                 : 0 1px 3px rgba(20, 24, 33, 0.06);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
@@ -31,20 +29,33 @@ $sidebar-screen-min-width   : 1024px;
 /* Default light theme for the site */
 :root {
     --global-base-color                 : #{$gray};
-    --global-bg-color                   : #fff;
-    --global-footer-bg-color            : #f2f3f3;
+    --global-bg-color                   : #faf9f6;
+    --global-footer-bg-color            : #f1f2f5;
     --global-border-color               : #{$lighter-gray};
-    --global-dark-border-color          : #bdc1c4;
-    --global-code-background-color      : #fafafa;
+    --global-dark-border-color          : #c7ccd4;
+    --global-code-background-color      : #f2f4f8;
     --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #0071eb; //#52adc8;
-    --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
+    --global-fig-caption-color          : #5b6370;
+    --global-link-color                 : #1d4ed8;
+    --global-link-color-hover           : #1e40af;
+    --global-link-color-visited         : #2563eb;
     --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
+    --global-masthead-link-color-hover  : #1d4ed8;
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #{$light-gray};
-    --global-thead-color                : #{$lighter-gray};
+    --global-thead-color                : #eceef2;
+
+    /* Editorial surface & CV tokens */
+    --cv-surface                        : #ffffff;
+    --cv-surface-subtle                 : #f4f5f8;
+    --cv-accent                         : #1d4ed8;
+    --cv-accent-hover                   : #1e40af;
+    --cv-btn-bg                         : #1d4ed8;
+    --cv-btn-hover                      : #1e40af;
+    --cv-accent-soft                    : rgba(29, 78, 216, 0.09);
+    --cv-accent-border                  : rgba(29, 78, 216, 0.24);
+    --cv-muted                          : #5b6370;
+    --cv-border                         : #e2e5ec;
+    --cv-shadow                         : 0 1px 3px rgba(20, 24, 33, 0.05), 0 4px 14px rgba(20, 24, 33, 0.03);
 }
 
