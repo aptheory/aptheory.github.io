@@ -1,37 +1,33 @@
-# The aptheory's Portfolio & Blog  
+# aptheory.github.io
 
-🚀 **Welcome to aptheory's personal website!** 🚀  
+Personal academic website, CV, and blog of **Thanawat Piyasawetkul (`aptheory`)** — Doctor of Pharmacy (PharmD), M.Pharm. candidate in Pharmaceutical Sciences, and Chemoinformatics Researcher at [QSAR Labs](https://qsarlabs.com/), Khon Kaen University, Thailand.
 
-This is a **Jekyll-powered portfolio and blog** where I showcase my journey as a pharmacist, my passion for coding, and my pursuit of AI science.  
+Live site: [aptheory.github.io](https://aptheory.github.io)
 
-## 📌 About Me  
-Hi, I'm **aptheory**!  
-- 🧪 **Pharmacist** by profession, passionate about industrial and innovation.  
-- 💻 **Coding Enthusiast**, exploring web development and software engineering.  
-- 🤖 **AI Science Learner**, diving into machine learning and AI applications.  
+## Focus
 
-## 📝 Blog & Portfolio  
-Here’s what you’ll find on my site:  
-- 🏆 **Portfolio:** Projects, coding experiments, and AI explorations.  
-- ✍️ **Blog Posts:** Thoughts on pharmacy, journal clubs, and AI learning experiences.  
-- 🔬 **Research & Insights:** My take on bridging pharmaceutical sciences with AI.  
+Research and writing at the intersection of pharmaceutical sciences, chemoinformatics, and AI-driven drug discovery.
 
----
+## Site Overview & Stats
 
-## Content
-### Journal Club
-I read mostly AI/ML research paper and summarize it in Thai:
-| Code  | Title  |
-|---|---|
-| JC001  | [Transformer Without Normalization](https://aptheory.github.io/journal-club/jc01/)  |
-| JC002  | [Exploring How LLMs Capture and Represent Domain-specific Knowledge](https://aptheory.github.io/journal-club/jc02/)  |
-| JC003  | [LLMs Get Lost In Multi-Turn Conversation](https://aptheory.github.io/journal-club/jc03/)  |
-| JC004  | [Reflect, Retry, Reward](https://aptheory.github.io/journal-club/jc04/)  |
-### Book Summary
-I read book and take down quick-actionable items and principles:
-| Code  | Title  |
-|---|---|
-| B001  | Let Them Theory ([Threads](https://www.threads.com/@aptheory/post/DLyTTUeqegW?xmt=AQF0G6U2pFGK-lOVLYyfvp0nEYqWiWMl9amjL37BAO0zVA))  |
+| Section | Count | Path | Description |
+| :--- | :---: | :--- | :--- |
+| Publications | 3 | [`/publications/`](https://aptheory.github.io/publications/) | Peer-reviewed journal articles |
+| Talks | 2 | [`/talks/`](https://aptheory.github.io/talks/) | Conference presentations and talks |
+| Blog Posts | 7 | [`/year-archive/`](https://aptheory.github.io/year-archive/) | AI/ML journal club summaries and notes |
+| CV | 1 | [`/cv/`](https://aptheory.github.io/cv/) | Web CV and downloadable PDF |
 
+## Built With
 
----
+- **Static Site Generator:** [Jekyll](https://jekyllrb.com/) (Ruby) with Liquid templates and Kramdown (GFM)
+- **Styling:** SCSS / Sass (custom Academic Editorial Paper & Blue theme with light and dark modes)
+- **Hosting & Deployment:** GitHub Pages (deployed from `master`)
+- **Local Preview:** Docker (`docker compose up`) or Bundler (`bundle exec jekyll serve`)
+
+## Template & Credits
+
+This site is built from the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template, which is forked from the [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/) theme by Michael Rose, licensed under the MIT License.
+
+## Links
+
+[Website](https://aptheory.github.io/) | [GitHub](https://github.com/aptheory) | [ORCID](https://orcid.org/0009-0001-9471-2433) | [LinkedIn](https://www.linkedin.com/in/thanawat-pi/) | [Threads](https://www.threads.com/@aptheory) | [Medium](https://medium.com/@thanawat.pi)
