@@ -565,7 +565,19 @@ redirect_from:
             <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
           </h3>
           <div class="cv-item-tags">
-            {% if post.type %}<span class="editorial-pill">{{ post.type }}</span>{% endif %}
+            {% if post.type %}
+              {% assign clean_type = post.type | remove: "Presentations" | remove: "presentations" | remove: "Presentation" | remove: "presentation" | strip %}
+              {% assign normalized_type = clean_type | replace: ", and ", "|" | replace: ", AND ", "|" | replace: " and ", "|" | replace: " AND ", "|" | replace: " & ", "|" | replace: "/", "|" | replace: ",", "|" %}
+              {% assign type_tags = normalized_type | split: "|" %}
+              {% for raw_tag in type_tags %}
+                {% assign tag = raw_tag | strip %}
+                {% if tag != "" %}
+                  {% assign first_char = tag | slice: 0, 1 | upcase %}
+                  {% assign rest_chars = tag | slice: 1, tag.size %}
+                  <span class="editorial-pill">{{ first_char }}{{ rest_chars }}</span>
+                {% endif %}
+              {% endfor %}
+            {% endif %}
             {% if post.date %}<span class="editorial-pill editorial-pill--muted">{{ post.date | date: "%b %Y" }}</span>{% endif %}
           </div>
         </div>
